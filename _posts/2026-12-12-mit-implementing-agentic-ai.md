@@ -12,7 +12,7 @@ layout: post
 - Probably wouldn't recommend to someone famaliar with Agentic AI concepts
 - Course leans more towards advocating for change versus deeper learning of Agentic AI
 
-Things in cybersecurity move quickly but it feels like with the rise of AI technologies it's moving at a rapid pace that I haven't experienced before. The AI space, especially agentic AI, is still in it's infancy so finding solid resources to level-up can be a challenge. Looking online there appears to be a number of solid options out there but for now I landed on [MIT's Implementing Agentic AI: Building Your Organizational Playbook]([MIT's Implementing Agentic AI: Building Your Organizational Playbook](https://mit-online.getsmarter.com/presentations/lp/mit-sloan-agentic-ai-program).
+Things in cybersecurity move quickly but it feels like with the rise of AI technologies it's moving at a rapid pace that I haven't experienced before. The AI space, especially agentic AI, is still in it's infancy so finding solid resources to level-up can be a challenge. Looking online there appears to be a number of solid options out there but for now I landed on [MIT's Implementing Agentic AI: Building Your Organizational Playbook](https://mit-online.getsmarter.com/presentations/lp/mit-sloan-agentic-ai-program).
 
 I won't regurgitate the outline on MIT's landing page but the course isn't meant to give you the ins and outs of agentic AI concepts. They give you a high level overview of what is agentic AI and how it differs from other forms for AI then they dig into certain considerations for implementing agentic AI. Once level-setting on agentic concepts they jump into concepts on building out solutions then finally on scaling your implementation.
 
