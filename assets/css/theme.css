@@ -89,9 +89,15 @@ h1, h2, h3, h4, h5, h6, b, strong, th { font-weight: 600; }
 .post th, .post td { padding: 8px 14px; border: 1px solid var(--line); text-align: left; }
 .post th { background: var(--panel); color: var(--text); }
 
-/* A "## TL;DR" heading followed by a list becomes a summary box. */
-.post #tldr { margin: 0; padding: 24px 28px 10px; border: 1px solid var(--line); border-bottom: 0; border-radius: 10px 10px 0 0; background: var(--panel); color: var(--purple); font-size: 18px; line-height: 1.5; letter-spacing: 0; }
-.post #tldr + ul { margin: 0 0 40px; padding: 0 28px 18px 48px; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 10px 10px; background: var(--panel); font-size: 15px; line-height: 1.65; }
+/* A "## Key points" or "## TL;DR" heading followed by a list becomes a summary box. */
+.post :is(#key-points, #tldr) { margin: 0; padding: 24px 28px 10px; border: 1px solid var(--line); border-bottom: 0; border-radius: 10px 10px 0 0; background: var(--panel); color: var(--purple); font-size: 18px; line-height: 1.5; letter-spacing: 0; }
+.post :is(#key-points, #tldr) + ul { margin: 0 0 40px; padding: 0 28px 18px 48px; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 10px 10px; background: var(--panel); font-size: 15px; line-height: 1.65; }
+
+/* The same box around any content: <div class="box" markdown="1"> ... </div> */
+.post .box { margin: 0 0 40px; padding: 24px 28px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); font-size: 15px; line-height: 1.65; }
+.post .box h2 { margin: 24px 0 10px; color: var(--purple); font-size: 18px; line-height: 1.5; letter-spacing: 0; }
+.post .box ul { margin: 0; padding-left: 20px; }
+.post .box > :first-child { margin-top: 0; }
 
 /* Code */
 code, pre { font-family: inherit; }

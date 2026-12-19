@@ -3,7 +3,7 @@ title: "MIT Implementing Agentic AI Takeaways"
 layout: post
 ---
 
-## TL;DR
+## Key points
 
 - The course basically walks you through filling out a word doc that you'd present / deliver to your organization advocating for implementing agentic AI
 - One can easily take this course alongside day-to-day operations (couple of hours per week over a month)
@@ -19,6 +19,8 @@ I won't regurgitate the outline on MIT's landing page, but the course isn't mean
 Over three weeks, you’ll build a practical roadmap for transforming an existing business process within your organization into an AI agent-powered workflow. You’ll examine real-world applications of agentic AI across various industries and explore established governance frameworks for implementing AI agents responsibly. You’ll also learn how to identify and manage the operational risks associated with agentic AI while maintaining security, accountability, and stakeholder trust.
 
 The playbook / course is broken down into three main sections or modules.
+
+<div class="box" markdown="1">
 
 ## Module 1: Define
 - Gauging your organizational appetite
@@ -36,6 +38,8 @@ The playbook / course is broken down into three main sections or modules.
 - Layered lines of defense for scale
 - Set governance structure
 - Final board recommendation
+
+</div>
 
 This course is somewhat timely as I'm in the thick of implementing agentic AI solutions inside my organization. So, from the angle of being a change agent and making the case for innovative technologies such as agentic AI I did find this course helpful. The playbook they provide is nicely laid out and asks important questions one should consider when trying to roll out AI enabled technologies within the organization.
 
