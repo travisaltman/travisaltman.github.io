@@ -28,7 +28,7 @@ Figure 2: Add port and destination settings
 
 Once you have set up port forwarding you can then go back to the main "Session" page and type in the IP address of your remote PC. You can also see that I am connecting to the remote SSH server on port 22. This could easily be changed to a port of your choosing. If your organization doesn't allow communication on port 22 but does allow port 443 simply put 443 in the port form. If this were the case you need to make sure that the remote SSH server is listening on port 443 instead of the default 22. Once you have done this you can save your session so that you can easily connect the next time. You can see that I have named my session HTTPtunnelViaSSH in Figure 3.
 
-![](/asets/puttymainmenu.png)
+![](/assets/puttymainmenu.png)
 
 Figure 3: Putty main menu
 

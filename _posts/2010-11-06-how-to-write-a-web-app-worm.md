@@ -11,7 +11,7 @@ Most web site worms spread because they allow javascript to be inserted somewher
 
 Let's get started. I went ahead and created several accounts within Gruyere to demo the attack, in this case Travis will be the attacker.
 
-![](images/Selection_082.png "Selection_082")](http://travisaltman.com/wp-content/Selection_082.png)
+![](/assets/Selection_082.png "Selection_082")
 
 To create a web app worm first you'll need to discover a vulnerability within a web app that allows you to insert javascript. Luckily the "New Snippet" functionality will allow us to insert javascript. Now to find vulnerable input that allows you to insert javascript may not be that easy. In order to successfully insert javascript you'll need to be able to insert certain characters such as "<" and ">". One great tool to find these characters which will in turn find vulnearbilities is [Firefox addon named "XSS Me"](https://addons.mozilla.org/en-US/firefox/addon/7598/). XSS Me will tell if an input will allow certain characters. So now that we have vulnerable input how do we get this worm started? As the attacker I will place the following link into a new snippet.
 

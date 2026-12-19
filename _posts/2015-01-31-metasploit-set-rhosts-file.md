@@ -13,4 +13,4 @@ set rhosts file:/path/to/file\
 This file will need to be values separated by a new line. Below is a screenshot for context.
 
 
-![](assets/metasploit-set-rhosts-file.jpg)
+![](/assets/metasploit-set-rhosts-file.jpg)
