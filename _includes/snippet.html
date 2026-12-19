@@ -1,0 +1,16 @@
+{%- comment -%} Short plain-text preview: joins the post's opening paragraphs, skipping ones that are only a link or image. {%- endcomment -%}
+{%- assign snippet = "" -%}
+{%- assign parts = include.post.excerpt | split: "<p>" -%}
+{%- for part in parts offset: 1 -%}
+  {%- assign html = part | split: "</p>" | first | strip -%}
+  {%- assign text = html | strip_html | normalize_whitespace -%}
+  {%- assign lead = html | slice: 0, 3 -%}
+  {%- assign links = html | split: "</a>" -%}
+  {%- if text == "" -%}{%- continue -%}{%- endif -%}
+  {%- if lead == "<a " and links.size == 1 -%}{%- continue -%}{%- endif -%}
+  {%- assign last = text | slice: -1 -%}
+  {%- unless ".!?:;…" contains last -%}{%- assign text = text | append: "." -%}{%- endunless -%}
+  {%- assign snippet = snippet | append: " " | append: text | strip -%}
+  {%- if snippet.size > 170 -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{{ snippet | truncatewords: 27, "…" }}

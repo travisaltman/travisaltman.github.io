@@ -1,14 +1,14 @@
 ---
 layout: default
 ---
-
-<article>
-  {% include meta.html post=page %}
+<article class="post">
+  <h1 class="post-title">{{ page.title }}</h1>
+  <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: site.date_format }}</time>
   {{ content }}
-  {% if page.comments != false and site.comments.isso or site.comments.disqus %}
-    <hr>
-    {% if site.comments.isso_domain %}<div id="isso-thread"></div>{% endif %}
-    {% if site.comments.disqus_shortname %}<div id="disqus_thread"></div>{% endif %}
-    <noscript>Please enable JavaScript to view comments.</noscript>
-  {% endif %}
 </article>
+{% if site.comments.disqus_shortname and page.comments != false %}<div id="disqus_thread"></div>{% endif %}
+{% if site.comments.isso_domain and page.comments != false %}<div id="isso-thread"></div>{% endif %}
+<nav class="post-nav" aria-label="More posts">
+  {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← Older: {{ page.previous.title }}</a>{% endif %}
+  {% if page.next %}<a href="{{ page.next.url | relative_url }}">Newer: {{ page.next.title }} →</a>{% else %}<a href="{{ "/" | relative_url }}">All posts</a>{% endif %}
+</nav>
